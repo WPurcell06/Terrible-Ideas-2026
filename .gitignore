@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Compiled binaries (Swift executables — build from source)
+vd_helper
+viewer
+viewer_test
+
+# Logs / error output
+*.err
+*.log
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo

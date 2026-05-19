@@ -1,0 +1,6 @@
+{
+  "max_right_steps": 8030,
+  "max_left_steps": -8470,
+  "movement": "differential_horizontal",
+  "note": "Right = +BREL/-AREL, Left = +AREL/-BREL"
+}
